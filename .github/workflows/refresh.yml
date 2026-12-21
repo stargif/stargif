@@ -1,0 +1,43 @@
+name: 刷新主页数据
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 每天北京时间 08:17
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: 生成卡片和数据
+        run: python3 scripts/generate.py
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 有变化才提交
+        run: |
+          git add assets README.md
+          if git diff --cached --quiet; then
+            echo "没有变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 刷新主页数据"
+          git pull --rebase
+          git push
