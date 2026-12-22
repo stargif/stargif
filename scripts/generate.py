@@ -54,6 +54,9 @@ X_HANDLE = "bianbianscnt"  # 不带 @
 CONTACTS = [dict(kind="mail", text=EMAIL)] + ([dict(kind="x", text="@" + X_HANDLE)] if X_HANDLE else [])
 
 FEATURED = [
+    dict(repo="rondelle", cn="晃一下找窗口", en="Rondelle", accent="#3b82f6",
+         desc="晃一下鼠标，应用围成一圈：停在哪个上，就列出它在所有桌面的窗口，点一下直达",
+         tags=["macOS", "窗口切换"]),
     dict(repo="quietcue", cn="隐形悬浮提词器", en="QuietCue", accent="#8b5cf6",
          desc="共享屏幕时对方看不到的置顶窗口：实时转写对话，用 DeepSeek 给出回答建议",
          tags=["macOS", "Windows", "Electron"]),

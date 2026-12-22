@@ -23,15 +23,18 @@
 ### 🧰 作品
 
 <p align="center">
+  <a href="https://github.com/stargif/rondelle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rondelle-dark.svg"><img alt="Rondelle · 晃一下找窗口" src="assets/cards/rondelle-light.svg" width="49%"></picture></a>
   <a href="https://github.com/stargif/quietcue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quietcue-dark.svg"><img alt="QuietCue · 隐形悬浮提词器" src="assets/cards/quietcue-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/stargif/wechat-antirecall"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/wechat-antirecall-dark.svg"><img alt="wechat-antirecall · 微信防撤回" src="assets/cards/wechat-antirecall-light.svg" width="49%"></picture></a>
-</p>
-<p align="center">
   <a href="https://github.com/stargif/claude-session-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/claude-session-monitor-dark.svg"><img alt="Claude 会话监控" src="assets/cards/claude-session-monitor-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/stargif/StickerMover"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/StickerMover-dark.svg"><img alt="StickerMover · 表情搬家" src="assets/cards/StickerMover-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
+  <a href="https://github.com/stargif/StickerMover"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/StickerMover-dark.svg"><img alt="StickerMover · 表情搬家" src="assets/cards/StickerMover-light.svg" width="49%"></picture></a>
   <a href="https://github.com/stargif/jijin-yingkui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jijin-yingkui-dark.svg"><img alt="FundBar · 基金盈亏" src="assets/cards/jijin-yingkui-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/stargif/amazon_reviews_voc_easy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/amazon_reviews_voc_easy-dark.svg"><img alt="easy-amazon-voc · 亚马逊评论分析" src="assets/cards/amazon_reviews_voc_easy-light.svg" width="49%"></picture></a>
 </p>
 
