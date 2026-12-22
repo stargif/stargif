@@ -41,11 +41,11 @@
 ### 🚀 最近发布
 
 <!--RELEASES:START-->
+- `2026-12-22` [**Rondelle** v0.1.0](https://github.com/stargif/rondelle/releases/tag/v0.1.0) · 晃一下找窗口
 - `2026-12-08` [**StickerMover** v0.1.0](https://github.com/stargif/StickerMover/releases/tag/v0.1.0) · 表情搬家
 - `2026-12-08` [**QuietCue** v1.1.0](https://github.com/stargif/quietcue/releases/tag/v1.1.0) · 隐形悬浮提词器
 - `2026-12-07` [**QuietCue** v1.0.0](https://github.com/stargif/quietcue/releases/tag/v1.0.0) · 隐形悬浮提词器
 - `2026-11-23` [**wechat-antirecall** v1.2.0](https://github.com/stargif/wechat-antirecall/releases/tag/v1.2.0) · 微信防撤回
-- `2026-10-28` [**FundBar** v1.0.1](https://github.com/stargif/jijin-yingkui/releases/tag/v1.0.1) · 基金盈亏
 <!--RELEASES:END-->
 
 ### 🧪 技术栈
