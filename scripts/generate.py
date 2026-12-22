@@ -291,9 +291,10 @@ def api_all(path: str, per_page: int = 100) -> list:
 
 def fetch():
     # 只统计有内容的公开原创仓库；主页仓库本身不算
+    # 新仓库的 size 要过一阵才统计出来，先是 0，所以识别出语言的也算有内容
     repos = [r for r in api_all(f"/users/{USER}/repos?type=owner")
              if not r.get("private") and not r.get("fork") and r["name"].lower() != USER.lower()
-             and r.get("size", 0) > 0]
+             and (r.get("size", 0) > 0 or r.get("language"))]
     by_name = {r["name"]: r for r in repos}
     langs: dict[str, int] = {}
     releases = []
