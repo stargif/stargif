@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/stargif/rondelle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rondelle-dark.svg"><img alt="Rondelle · 晃一下找窗口" src="assets/cards/rondelle-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/stargif/quietcue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quietcue-dark.svg"><img alt="QuietCue · 隐形悬浮提词器" src="assets/cards/quietcue-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/stargif/quietcue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quietcue-dark.svg"><img alt="QuietCue · 悬浮提词器" src="assets/cards/quietcue-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/stargif/wechat-antirecall"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/wechat-antirecall-dark.svg"><img alt="wechat-antirecall · 微信防撤回" src="assets/cards/wechat-antirecall-light.svg" width="49%"></picture></a>
