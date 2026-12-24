@@ -41,11 +41,11 @@
 ### 🚀 最近发布
 
 <!--RELEASES:START-->
+- `2026-12-23` [**Rondelle** v0.2.1](https://github.com/stargif/rondelle/releases/tag/v0.2.1) · 晃一下找窗口
 - `2026-12-22` [**Rondelle** v0.2.0](https://github.com/stargif/rondelle/releases/tag/v0.2.0) · 晃一下找窗口
 - `2026-12-22` [**QuietCue** v1.2.1](https://github.com/stargif/quietcue/releases/tag/v1.2.1) · 悬浮提词器
 - `2026-12-22` [**Rondelle** v0.1.0](https://github.com/stargif/rondelle/releases/tag/v0.1.0) · 晃一下找窗口
 - `2026-12-08` [**StickerMover** v0.1.0](https://github.com/stargif/StickerMover/releases/tag/v0.1.0) · 表情搬家
-- `2026-12-08` [**QuietCue** v1.1.0](https://github.com/stargif/quietcue/releases/tag/v1.1.0) · 悬浮提词器
 <!--RELEASES:END-->
 
 ### 🧪 技术栈
